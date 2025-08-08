@@ -1,0 +1,93 @@
+.job-card {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.3s ease;
+}
+
+.job-card:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.progress-container {
+    margin: 15px 0;
+}
+
+.status-badge {
+    font-size: 0.8em;
+    padding: 4px 8px;
+}
+
+.result-item {
+    border-left: 4px solid #007bff;
+    padding-left: 15px;
+    margin-bottom: 15px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    padding: 10px 15px;
+}
+
+.confidence-high { 
+    border-left-color: #28a745; 
+}
+
+.confidence-medium { 
+    border-left-color: #ffc107; 
+}
+
+.confidence-low { 
+    border-left-color: #dc3545; 
+}
+
+.keyword-tag {
+    background-color: #e9ecef;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    margin-right: 5px;
+    margin-bottom: 3px;
+    display: inline-block;
+}
+
+.current-task {
+    font-style: italic;
+    color: #6c757d;
+}
+
+.job-stats {
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.loading-spinner {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+/* Sticky New Analysis Card */
+.sticky-form {
+    position: sticky;
+    top: 20px;
+    z-index: 1000;
+    height: fit-content;
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+}
+
+/* For smaller screens, don't make it sticky to avoid taking up too much space */
+@media (max-width: 991px) {
+    .sticky-form {
+        position: relative;
+        height: auto;
+        max-height: none;
+        overflow-y: visible;
+    }
+}
+
+/* Ensure the form container takes proper height */
+.form-container {
+    display: flex;
+    flex-direction: column;
+}

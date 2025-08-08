@@ -1,0 +1,63 @@
+{
+  "donation_keywords": [
+    "donation",
+    "donate",
+    "donor",
+    "donors",
+    "giving",
+    "gift",
+    "gifts",
+    "philanthropy",
+    "philanthropic",
+    "endowment",
+    "scholarship",
+    "scholarships",
+    "support",
+    "sponsor",
+    "sponsorship",
+    "contribution",
+    "contribute",
+    "foundation",
+    "charitable",
+    "charity",
+    "fund",
+    "funding",
+    "fundraising",
+    "benefactor",
+    "patron",
+    "alumni giving",
+    "development office",
+    "advancement",
+    "recognition",
+    "honor",
+    "tribute",
+    "memorial",
+    "legacy",
+    "bequest"
+  ],
+  "high_value_keywords": [
+    "donation",
+    "donate",
+    "donor",
+    "donors",
+    "giving",
+    "philanthropy",
+    "endowment",
+    "scholarship",
+    "recognition",
+    "memorial",
+    "tribute"
+  ],
+  "confidence_weights": {
+    "exact_match": 1.0,
+    "partial_match": 0.7,
+    "context_match": 0.5
+  },
+  "sitemap_paths": [
+    "/sitemap.xml",
+    "/sitemap_index.xml",
+    "/sitemap",
+    "/sitemap.html",
+    "/robots.txt"
+  ]
+}
