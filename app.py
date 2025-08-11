@@ -1,7 +1,8 @@
 from flask import Flask, render_template, request, jsonify, send_from_directory
 from flask_socketio import SocketIO, emit
 import asyncio
-import threading
+from engineio.async_drivers import threading
+import threading as threadingX
 import uuid
 import re
 import os
@@ -9,10 +10,11 @@ from typing import Dict
 from sitemap_processor import SitemapProcessor
 import secrets
 from urllib.parse import urlparse
+from engineio.async_drivers import gevent
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = f'{secrets.token_hex(16)}'
-socketio = SocketIO(app, cors_allowed_origins="*")
+socketio = SocketIO(app, cors_allowed_origins="*", async_mode='threading')
 
 # Store active jobs
 active_jobs: Dict[str, Dict] = {}
@@ -204,7 +206,7 @@ def start_analysis():
         )
         loop.close()
     
-    thread = threading.Thread(target=run_async)
+    thread = threadingX.Thread(target=run_async)
     thread.daemon = True
     thread.start()
     

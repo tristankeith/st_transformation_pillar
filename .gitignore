@@ -6,6 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
+# self
+build.json
+output/
+
 # Distribution / packaging
 .Python
 include
